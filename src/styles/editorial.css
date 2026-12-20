@@ -1,0 +1,1203 @@
+/* Editorial art direction: photography, typography, and considered motion. */
+:root {
+  --editorial-ink: #211d19;
+  --editorial-paper: #fcfaf5;
+  --editorial-gold: #dbc39c;
+}
+body {
+  background: var(--editorial-paper);
+}
+.button {
+  transition:
+    background-color 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+}
+.button > svg,
+.text-link > svg {
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+.button:hover:not(:disabled) > svg,
+.text-link:hover > svg {
+  transform: translateX(4px);
+}
+.button-dark:hover {
+  background: #745934;
+  border-color: #745934;
+}
+.text-link {
+  text-underline-offset: 7px;
+}
+.brand-mark {
+  display: block;
+  width: 55px;
+  height: 68px;
+  color: #8d6e42;
+}
+
+/* The homepage navigation belongs to the campaign plane. */
+.site-header {
+  transition:
+    box-shadow 0.3s,
+    background-color 0.3s;
+}
+.site-header.is-home {
+  margin-bottom: -147px;
+}
+.site-header.is-home + main {
+  background: var(--editorial-ink);
+}
+.site-header.is-home:not(.scrolled) {
+  color: #faf4e9;
+  background: linear-gradient(180deg, #1915118c, #19151125);
+}
+.site-header.is-home:not(.scrolled) .main-nav {
+  background: transparent;
+  border-bottom-color: #ffffff26;
+}
+.site-header.is-home:not(.scrolled) .category-nav {
+  background: transparent;
+  color: #f2e9dc;
+}
+.site-header.is-home:not(.scrolled) .wordmark,
+.site-header.is-home:not(.scrolled) .icon-button {
+  color: #faf4e9;
+}
+.site-header.is-home:not(.scrolled) .nav-left a:hover,
+.site-header.is-home:not(.scrolled) .nav-actions .icon-button:hover,
+.site-header.is-home:not(.scrolled) .category-nav a:hover {
+  color: #e9cf9f;
+}
+.site-header.is-home:not(.scrolled) :focus-visible {
+  outline-color: #ead2a9;
+}
+.site-header.is-home .mega-menu {
+  color: #242321;
+  background: #fcfaf5;
+}
+.site-header.is-home .mega-menu :focus-visible {
+  outline-color: #795d37;
+}
+.site-header .main-nav {
+  transition:
+    background-color 0.3s,
+    border-color 0.3s;
+}
+.announcement {
+  background: #211e19;
+  letter-spacing: 0.12em;
+  font-size: 9px;
+}
+.wordmark {
+  font-size: 40px;
+  letter-spacing: 0.11em;
+}
+.nav-left {
+  font-size: 11px;
+  gap: 23px;
+}
+.category-nav {
+  letter-spacing: 0.045em;
+}
+.nav-left a,
+.category-nav a {
+  text-decoration-color: transparent;
+  text-underline-offset: 6px;
+  transition:
+    color 0.25s,
+    text-decoration-color 0.25s;
+}
+.nav-left a:hover,
+.category-nav a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: currentColor;
+}
+
+/* A portrait-led, full-bleed campaign. No secondary promotions. */
+.home-editorial {
+  background: var(--editorial-paper);
+}
+.campaign-hero {
+  height: min(930px, 100svh);
+  min-height: 720px;
+  background: #211d19;
+}
+.campaign-media {
+  position: absolute;
+  inset: 0;
+}
+.campaign-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.campaign-hero .campaign-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.campaign-content {
+  min-height: inherit;
+  padding-top: 135px;
+  padding-bottom: 55px;
+}
+.campaign-content > div {
+  width: 53%;
+  padding: 0;
+}
+.campaign-brand {
+  color: #faf2e5;
+  font-size: clamp(92px, 9.5vw, 143px);
+  font-weight: 400;
+  letter-spacing: 0.045em;
+  line-height: 0.84;
+}
+.campaign-eyebrow {
+  color: #e1cfb0;
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  margin: 21px 0 41px;
+}
+.campaign-content h1 {
+  color: #faf2e5;
+  font-size: clamp(48px, 4.7vw, 68px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.campaign-content h1 em {
+  color: #ddc19a;
+}
+.campaign-description {
+  max-width: 375px;
+  font-size: 13px;
+  line-height: 1.85;
+  color: #e5dbcd;
+  margin-top: 25px;
+}
+.campaign-actions {
+  margin-top: 32px;
+  gap: 30px;
+}
+.campaign-actions .button {
+  background: #ead8ba;
+  color: #2c251b;
+  border-color: #ead8ba;
+  font-size: 10px;
+  min-height: 53px;
+  padding-inline: 26px;
+}
+.campaign-actions .button:hover {
+  background: #faf2e5;
+  border-color: #faf2e5;
+}
+.campaign-actions .text-link {
+  border-color: #c8ae85;
+  color: #f6ecdc;
+}
+.campaign-actions .text-link:hover {
+  color: #fff;
+}
+
+/* White space has a rhythm rather than a repeated template. */
+.home-intro {
+  padding: 100px 24px 91px;
+}
+.home-intro .brand-mark {
+  margin: 0 auto 26px;
+  width: 48px;
+  height: 61px;
+}
+.home-intro .eyebrow {
+  font-size: 9px;
+  letter-spacing: 0.19em;
+}
+.home-intro h2 {
+  font-size: clamp(42px, 4.55vw, 65px);
+  margin: 17px 0 16px;
+  letter-spacing: -0.035em;
+}
+.home-intro h2 em {
+  color: #8d6d40;
+}
+.home-intro p:not(.eyebrow) {
+  font-size: 12px;
+  line-height: 1.9;
+}
+.home-editorial .section-heading {
+  margin-bottom: 42px;
+}
+.home-editorial .section-heading h2 {
+  font-size: clamp(38px, 3.65vw, 54px);
+  letter-spacing: -0.035em;
+}
+.home-editorial .category-section {
+  padding-bottom: 116px;
+}
+.home-editorial .category-grid {
+  gap: 24px;
+}
+.home-editorial .category-card:nth-child(even) {
+  padding-top: 42px;
+}
+.home-editorial .category-image {
+  aspect-ratio: 0.8;
+  background: #eee6d8;
+}
+.home-editorial .category-image img {
+  object-position: center;
+}
+.category-caption h3 {
+  font-size: 30px;
+}
+.category-caption > a > svg {
+  transition: transform 0.3s;
+}
+.category-caption > a:hover > svg {
+  transform: translateX(5px);
+}
+.category-caption p {
+  font-size: 10px;
+  letter-spacing: 0.025em;
+}
+.category-image-link {
+  background: #fcfaf4ef;
+  padding: 14px;
+}
+.home-editorial .bestsellers {
+  padding-bottom: 117px;
+}
+.product-image-wrap {
+  background: #f0ede5;
+}
+.product-image-wrap > .wishlist-button {
+  background: #fffdf7ed;
+  border-radius: 50%;
+  right: 10px;
+  top: 10px;
+}
+.product-badge {
+  background: #fffdf7ed;
+  font-size: 8px;
+  letter-spacing: 0.12em;
+  padding: 6px 9px;
+}
+.product-name {
+  font-size: 23px;
+}
+.product-info {
+  padding-top: 18px;
+}
+.product-price {
+  font-size: 12px;
+}
+.product-actions button:hover {
+  background: #393025;
+}
+.collection-image {
+  overflow: hidden;
+}
+.collection-caption h3 {
+  font-size: 38px;
+}
+.collection-caption .eyebrow {
+  letter-spacing: 0.18em;
+}
+
+/* Signature collection chapters are fully keyboard-operable tabs. */
+.signature-chapters {
+  padding: 100px 0 105px;
+  background: #eee7dc;
+}
+.chapter-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.5fr;
+  gap: 7%;
+  align-items: center;
+}
+.chapter-introduction {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #655b4d;
+  margin-bottom: 38px;
+}
+.chapter-tabs {
+  border-top: 1px solid #cbbda7;
+}
+.chapter-tabs > button {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  border: 0;
+  border-bottom: 1px solid #cbbda7;
+  background: none;
+  color: #716555;
+  padding: 24px 0;
+  text-align: left;
+}
+.chapter-tabs > button.is-selected {
+  color: #29231b;
+  border-bottom-color: #8a7049;
+}
+.chapter-index {
+  font-size: 9px;
+  color: #655b4d;
+  letter-spacing: 0.08em;
+}
+.chapter-name {
+  flex: 1;
+  font: 400 clamp(29px, 2.7vw, 39px)/1.1 var(--serif);
+  letter-spacing: -0.025em;
+}
+.chapter-tabs > button.is-selected .chapter-name {
+  font-style: italic;
+}
+.chapter-tabs > button > svg {
+  align-self: center;
+  flex: none;
+  color: #7a5f39;
+  transform: translateX(-5px);
+  opacity: 0;
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+}
+.chapter-tabs > button.is-selected > svg,
+.chapter-tabs > button:hover > svg {
+  opacity: 1;
+  transform: translateX(0);
+}
+.collection-chapter-panel[hidden] {
+  display: none;
+}
+.collection-chapter-panel:focus-visible {
+  outline-offset: 7px;
+}
+.chapter-image-link {
+  display: block;
+  aspect-ratio: 1.47;
+  overflow: hidden;
+  background: #d9d0c0;
+}
+.chapter-image-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.chapter-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 27px;
+  padding-top: 25px;
+}
+.chapter-caption > .text-link {
+  flex: none;
+  font-size: 9px;
+}
+.chapter-caption .eyebrow {
+  font-size: 8px;
+  margin-bottom: 10px;
+}
+.chapter-caption p:not(.eyebrow) {
+  font: 400 24px/1.25 var(--serif);
+  max-width: 435px;
+  color: #3c3428;
+}
+
+/* A darker accent makes the featured piece feel like a moment. */
+.feature-nocturne {
+  background: #211c17;
+  min-height: 640px;
+}
+.feature-nocturne > .feature-image,
+.feature-nocturne > .feature-copy {
+  min-width: 0;
+}
+.feature-nocturne .feature-image {
+  background: #211c17;
+}
+.feature-nocturne .feature-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 640px;
+  object-fit: cover;
+}
+.feature-nocturne .feature-copy {
+  background: #211c17;
+  color: #f5ecdf;
+  padding: 12% 15%;
+}
+.feature-nocturne .feature-copy h2 {
+  color: #f5ecdf;
+  font-size: clamp(51px, 5.4vw, 76px);
+}
+.feature-nocturne .feature-copy h2 em {
+  color: #d9bc90;
+}
+.feature-nocturne .feature-copy > p:not(.eyebrow) {
+  color: #d7cbbc;
+  font-size: 12px;
+}
+.feature-nocturne .feature-copy > p.feature-product-meta {
+  font-size: 9px;
+  letter-spacing: 0.13em;
+  color: #dcc39d;
+}
+.feature-nocturne .feature-secondary-link {
+  color: #d4c7b5;
+}
+.feature-nocturne .text-link-light {
+  color: #f5ecdf;
+  border-color: #b59a71;
+}
+.feature-nocturne .text-link-light:hover {
+  color: #fff;
+}
+.gift-editorial .gifting-copy {
+  background: #e9dfcf;
+  padding: 12% 15%;
+}
+.gift-editorial .gifting-copy h2 {
+  font-size: clamp(48px, 5vw, 70px);
+}
+.gift-editorial .gift-links {
+  margin-top: 32px;
+}
+.gift-editorial .gifting-image img {
+  object-position: center;
+}
+.atelier-editorial-copy h2 {
+  font-size: clamp(50px, 5.1vw, 74px);
+}
+.atelier-editorial-copy > p:not(.eyebrow) {
+  font-size: 13px;
+}
+.reviews-section {
+  padding-top: 104px;
+  padding-bottom: 105px;
+}
+.reviews-title h2 {
+  font-size: clamp(37px, 3.4vw, 49px);
+}
+.review > p {
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+.review-carousel {
+  max-width: 900px;
+}
+.reviews-nav > span {
+  color: #655b4e;
+  letter-spacing: 0.18em;
+}
+.reviews-nav button {
+  border-radius: 50%;
+  border-color: #cbbb9f;
+  background: transparent;
+}
+.journal-preview {
+  background: #f1ece3;
+  padding: 95px 0 103px;
+}
+.journal-preview-grid {
+  gap: 27px;
+}
+.journal-preview-story:nth-child(2) {
+  padding-top: 42px;
+}
+.journal-preview-story > a img {
+  height: 310px;
+}
+.journal-preview-story h3 {
+  font-size: 32px;
+  letter-spacing: -0.02em;
+}
+
+/* A magazine cover, followed by the existing searchable journal. */
+.journal-cover {
+  position: relative;
+  overflow: hidden;
+  min-height: 650px;
+  background: #28251f;
+  color: #fbf3e7;
+}
+.journal-cover-image {
+  position: absolute;
+  inset: 0;
+  width: 118%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.journal-cover-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #191713e8 0%,
+    #1b1814bf 38%,
+    #1b181430 74%,
+    #1b18140a 100%
+  );
+}
+.journal-cover-content {
+  position: relative;
+  padding-top: 80px;
+  padding-bottom: 78px;
+}
+.journal-cover-brand {
+  font: 400 clamp(66px, 7.1vw, 101px)/0.85 var(--serif);
+  letter-spacing: 0.07em;
+  color: #faf1e3;
+}
+.journal-cover-brand > span {
+  display: block;
+  font:
+    500 9px/1.2 Manrope,
+    sans-serif;
+  letter-spacing: 0.28em;
+  margin-top: 17px;
+}
+.journal-cover-content h1 {
+  max-width: 600px;
+  font-size: clamp(43px, 4.6vw, 64px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  margin: 37px 0 23px;
+}
+.journal-cover-content h1,
+.home-editorial .section-heading h2,
+.article-detail-heading h1 {
+  text-wrap: balance;
+}
+.journal-cover-content > p {
+  color: #eee3d1;
+  max-width: 420px;
+  line-height: 1.9;
+  font-size: 12px;
+}
+.journal-cover .journal-feature {
+  display: inline-flex;
+  grid-template-columns: none;
+  background: #f0e2c9;
+  border-color: #f0e2c9;
+  color: #2b241c;
+  margin-top: 29px;
+}
+.journal-cover .journal-feature:hover {
+  background: #fff9ee;
+  border-color: #fff9ee;
+}
+.journal-section {
+  padding-top: 83px;
+}
+.journal-section > .section-heading {
+  margin-bottom: 32px;
+}
+.journal-section .journal-toolbar {
+  margin-top: 26px;
+}
+.article-image {
+  aspect-ratio: 1.09;
+}
+.article-card h3 {
+  font-size: 32px;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+.article-card > .eyebrow {
+  font-size: 8px;
+  letter-spacing: 0.13em;
+}
+.article-detail-heading {
+  padding-top: 81px;
+  padding-bottom: 75px;
+}
+.article-detail-heading h1 {
+  font-size: clamp(49px, 5.8vw, 79px);
+  max-width: 940px;
+}
+.article-detail-hero {
+  max-height: 590px;
+}
+.article-body {
+  max-width: 740px;
+  padding-top: 68px;
+}
+.article-body > p:first-child::first-letter {
+  float: left;
+  font-size: 73px;
+  line-height: 0.8;
+  padding: 10px 10px 0 0;
+  color: #7d6039;
+}
+.article-body .article-copy-section p {
+  font-size: 24px;
+}
+.article-body .article-copy-section h2 {
+  font-size: 38px;
+}
+.author-card {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  background: transparent !important;
+  border-top: 1px solid #d9cebb !important;
+}
+
+/* The final impression is a signature, not a wall of badges. */
+.newsletter {
+  background: #ede5d7;
+  border-top: 1px solid #d7cbb7;
+  padding-top: 83px;
+  padding-bottom: 82px;
+}
+.newsletter h2 {
+  font-size: clamp(38px, 3.5vw, 50px);
+  letter-spacing: -0.03em;
+}
+.newsletter .eyebrow {
+  font-size: 8px;
+  letter-spacing: 0.19em;
+}
+.newsletter-input {
+  align-items: center;
+  padding-bottom: 10px;
+  gap: 15px;
+}
+.newsletter-input input {
+  font-size: 13px;
+  padding-block: 11px;
+}
+.newsletter-input button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  border: 1px solid #8f7958;
+  border-radius: 50%;
+  color: #3c3020;
+  background: transparent;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.newsletter-input button:hover {
+  background: #30291e;
+  color: #fff7eb;
+}
+.site-footer {
+  background: #221f1a;
+  padding-top: 69px;
+  padding-bottom: 24px;
+}
+.footer-brand .brand-mark {
+  width: 58px;
+  height: 70px;
+  color: #dfc5a0;
+  margin-bottom: 18px;
+}
+.footer-brand p {
+  margin-top: 0;
+}
+.footer-main {
+  padding-bottom: 45px;
+}
+.footer-signature {
+  display: block;
+  width: 100%;
+  text-align: center;
+  font: 400 clamp(64px, 18.5vw, 280px)/0.86 var(--serif);
+  color: #e4d4ba;
+  letter-spacing: 0.04em;
+  padding: 20px 0 40px;
+  transition: color 0.3s;
+}
+.footer-signature:hover {
+  color: #fff1d8;
+}
+.footer-bottom {
+  border-top-color: #ffffff23;
+  padding-top: 23px;
+  color: #c4b8a5;
+}
+
+@media (max-width: 1100px) {
+  .nav-left {
+    font-size: 10px;
+    gap: 17px;
+  }
+  .wordmark {
+    font-size: 36px;
+  }
+  .campaign-brand {
+    font-size: 100px;
+  }
+  .campaign-content h1 {
+    font-size: 57px;
+  }
+  .campaign-content > div {
+    width: 58%;
+  }
+  .home-editorial .category-grid {
+    gap: 18px;
+  }
+  .chapter-layout {
+    gap: 5%;
+    grid-template-columns: 0.8fr 1.25fr;
+  }
+  .chapter-name {
+    font-size: 31px;
+  }
+  .chapter-caption {
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+  }
+  .chapter-image-link {
+    aspect-ratio: 1.2;
+  }
+  .feature-nocturne .feature-copy {
+    padding: 11%;
+  }
+  .gift-editorial .gifting-copy {
+    padding: 11%;
+  }
+  .journal-preview-story > a img {
+    height: 260px;
+  }
+  .journal-preview-story h3 {
+    font-size: 29px;
+  }
+}
+@media (max-width: 850px) {
+  .site-header.is-home {
+    margin-bottom: -100px;
+  }
+  .wordmark {
+    font-size: 31px;
+  }
+  .campaign-hero {
+    min-height: 760px;
+    height: min(930px, 100svh);
+  }
+  .campaign-content {
+    padding-top: 130px;
+    padding-bottom: 75px;
+    align-items: start;
+  }
+  .campaign-content > div {
+    width: 85%;
+    padding: 0;
+  }
+  .campaign-hero .campaign-image {
+    object-position: right bottom;
+  }
+  .campaign-brand {
+    font-size: 98px;
+  }
+  .campaign-content h1 {
+    font-size: 58px;
+    max-width: 500px;
+  }
+  .campaign-description {
+    max-width: 340px;
+  }
+  .home-editorial .category-card:nth-child(even) {
+    padding-top: 32px;
+  }
+  .home-editorial .category-grid {
+    gap: 35px 20px;
+  }
+  .home-editorial .category-image {
+    aspect-ratio: 0.94;
+  }
+  .home-editorial .category-caption h3 {
+    font-size: 31px;
+  }
+  .journal-cover {
+    min-height: 610px;
+  }
+  .journal-cover-content h1 {
+    max-width: 510px;
+    font-size: 57px;
+  }
+  .journal-cover-content {
+    padding-top: 72px;
+  }
+  .journal-cover-image {
+    width: 130%;
+  }
+  .journal-preview-grid {
+    gap: 20px;
+  }
+  .journal-preview-story > a img {
+    height: 240px;
+  }
+  .journal-preview-story h3 {
+    font-size: 26px;
+  }
+  .journal-preview-story:nth-child(2) {
+    padding-top: 27px;
+  }
+  .feature-nocturne .feature-image img {
+    min-height: 530px;
+  }
+  .feature-nocturne .feature-copy h2 {
+    font-size: 53px;
+  }
+}
+@media (max-width: 700px) {
+  .chapter-layout {
+    display: block;
+  }
+  .chapter-introduction {
+    margin: 0 0 22px;
+    font-size: 11px;
+  }
+  .chapter-introduction br {
+    display: none;
+  }
+  .chapter-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    border: 0;
+    margin-bottom: 26px;
+  }
+  .chapter-tabs > button {
+    display: block;
+    min-width: 0;
+    padding: 0 0 17px;
+    border-bottom-color: #cbbda7;
+  }
+  .chapter-index {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 9px;
+  }
+  .chapter-name {
+    display: block;
+    font-size: 27px;
+    line-height: 1.05;
+  }
+  .chapter-tabs > button > svg {
+    display: none;
+  }
+  .chapter-image-link {
+    aspect-ratio: 1.2;
+  }
+  .chapter-caption {
+    padding-top: 22px;
+  }
+  .chapter-caption p:not(.eyebrow) {
+    font-size: 25px;
+  }
+}
+@media (max-width: 600px) {
+  .announcement {
+    font-size: 8px;
+    letter-spacing: 0.08em;
+  }
+  .wordmark {
+    font-size: 28px;
+  }
+  .campaign-hero {
+    height: max(780px, 100svh);
+    min-height: 0;
+    max-height: 900px;
+  }
+  .campaign-content {
+    padding-top: 154px;
+    padding-bottom: 0;
+    min-height: 0;
+    width: calc(100% - 40px);
+  }
+  .campaign-content > div {
+    width: 100%;
+  }
+  .campaign-brand {
+    font-size: clamp(61px, 17.6vw, 78px);
+    letter-spacing: 0.035em;
+    line-height: 0.9;
+  }
+  .campaign-eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.19em;
+    margin: 18px 0 29px;
+  }
+  .campaign-content h1 {
+    font-size: clamp(42px, 12.1vw, 51px);
+    line-height: 0.98;
+    max-width: 360px;
+  }
+  .campaign-description {
+    max-width: 286px;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 21px;
+    color: #f2e7d6;
+  }
+  .campaign-actions {
+    margin-top: 28px;
+    gap: 23px;
+    align-items: center;
+  }
+  .campaign-actions .button {
+    min-height: 49px;
+    padding-inline: 17px;
+    gap: 15px;
+    font-size: 9px;
+  }
+  .campaign-actions .text-link {
+    font-size: 9px;
+    gap: 10px;
+  }
+  .home-intro {
+    padding: 66px 22px 61px;
+  }
+  .home-intro .brand-mark {
+    width: 41px;
+    height: 53px;
+    margin-bottom: 23px;
+  }
+  .home-intro h2 {
+    font-size: 43px;
+    margin-top: 17px;
+  }
+  .home-intro .eyebrow {
+    font-size: 8px;
+  }
+  .home-intro p:not(.eyebrow) {
+    font-size: 11px;
+  }
+  .home-editorial .section-heading {
+    margin-bottom: 28px;
+  }
+  .home-editorial .section-heading h2 {
+    font-size: 38px;
+  }
+  .home-editorial .category-section {
+    padding-bottom: 75px;
+  }
+  .home-editorial .category-grid {
+    gap: 28px 13px;
+  }
+  .home-editorial .category-image {
+    aspect-ratio: 0.78;
+  }
+  .home-editorial .category-card:nth-child(even) {
+    padding-top: 28px;
+  }
+  .home-editorial .category-caption h3 {
+    font-size: 25px;
+  }
+  .category-caption p {
+    font-size: 9px;
+  }
+  .home-editorial .bestsellers {
+    padding-bottom: 76px;
+  }
+  .product-name {
+    font-size: 20px;
+  }
+  .product-badge {
+    font-size: 7px;
+    padding: 5px 6px;
+    left: 8px;
+    top: 9px;
+  }
+  .product-image-wrap > .wishlist-button {
+    top: 6px;
+    right: 6px;
+  }
+  .product-info {
+    padding-top: 12px;
+  }
+  .signature-chapters {
+    padding: 65px 0 68px;
+  }
+  .chapter-tabs {
+    gap: 12px;
+  }
+  .chapter-name {
+    font-size: 23px;
+  }
+  .chapter-caption p:not(.eyebrow) {
+    font-size: 23px;
+  }
+  .chapter-image-link {
+    aspect-ratio: 1.1;
+  }
+  .feature-nocturne {
+    min-height: 0;
+  }
+  .feature-nocturne .feature-image {
+    height: 420px;
+  }
+  .feature-nocturne .feature-image img {
+    min-height: 0;
+    height: 100%;
+  }
+  .feature-nocturne .feature-copy {
+    padding: 58px 26px 65px;
+  }
+  .feature-nocturne .feature-copy h2 {
+    font-size: clamp(46px, 13.6vw, 56px);
+  }
+  .feature-nocturne .feature-copy > p.feature-product-meta {
+    font-size: 9px;
+  }
+  .gift-editorial .gifting-copy {
+    padding: 55px 25px 65px;
+  }
+  .gift-editorial .gifting-copy h2 {
+    font-size: 54px;
+  }
+  .atelier-editorial-copy h2 {
+    font-size: 55px;
+  }
+  .atelier-editorial-copy > p:not(.eyebrow) {
+    font-size: 12px;
+  }
+  .reviews-section {
+    padding-top: 67px;
+    padding-bottom: 68px;
+  }
+  .reviews-title h2 {
+    font-size: 37px;
+  }
+  .review > p {
+    font-size: 31px;
+  }
+  .journal-preview {
+    padding: 64px 0 72px;
+  }
+  .journal-preview-grid {
+    gap: 38px;
+  }
+  .journal-preview-story:nth-child(2) {
+    padding-top: 0;
+  }
+  .journal-preview-story > a img {
+    height: 300px;
+  }
+  .journal-preview-story h3 {
+    font-size: 31px;
+  }
+  .journal-cover {
+    min-height: 620px;
+  }
+  .journal-cover-image {
+    width: 145%;
+    object-position: 64% center;
+  }
+  .journal-cover-shade {
+    background: linear-gradient(90deg, #191713e8, #1b1814a8);
+  }
+  .journal-cover-content {
+    padding-top: 63px;
+    padding-bottom: 62px;
+  }
+  .journal-cover-brand {
+    font-size: 64px;
+    letter-spacing: 0.04em;
+  }
+  .journal-cover-brand > span {
+    font-size: 8px;
+    margin-top: 15px;
+  }
+  .journal-cover-content h1 {
+    font-size: 48px;
+    margin-top: 31px;
+    max-width: 340px;
+  }
+  .journal-cover-content > p {
+    font-size: 12px;
+    max-width: 310px;
+  }
+  .journal-cover .journal-feature {
+    min-height: 48px;
+    margin-top: 26px;
+  }
+  .journal-section {
+    padding-top: 60px;
+  }
+  .journal-section > .section-heading h2 {
+    font-size: 39px;
+  }
+  .article-card h3 {
+    font-size: 25px;
+  }
+  .article-card > .eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.08em;
+  }
+  .article-detail-heading {
+    padding-top: 59px;
+    padding-bottom: 55px;
+  }
+  .article-detail-heading h1 {
+    font-size: 49px;
+  }
+  .article-body {
+    padding-top: 45px;
+  }
+  .article-body > p:first-child::first-letter {
+    font-size: 61px;
+    padding-top: 8px;
+  }
+  .article-body .article-copy-section p {
+    font-size: 23px;
+  }
+  .article-body .article-copy-section h2 {
+    font-size: 32px;
+  }
+  .newsletter {
+    padding: 58px 0 60px;
+  }
+  .newsletter h2 {
+    font-size: 41px;
+  }
+  .newsletter .eyebrow {
+    font-size: 8px;
+  }
+  .site-footer {
+    padding-top: 54px;
+  }
+  .footer-brand .brand-mark {
+    width: 48px;
+    height: 59px;
+  }
+  .footer-main {
+    padding-bottom: 23px;
+  }
+  .footer-signature {
+    font-size: clamp(61px, 18.5vw, 100px);
+    padding: 18px 0 27px;
+    letter-spacing: 0.03em;
+  }
+  .footer-bottom {
+    padding-top: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button > svg,
+  .text-link > svg,
+  .chapter-tabs > button > svg {
+    transition: none;
+  }
+  .button:hover > svg,
+  .text-link:hover > svg {
+    transform: none;
+  }
+}
